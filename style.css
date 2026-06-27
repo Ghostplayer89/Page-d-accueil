@@ -1,0 +1,178 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   GÉNÉRAL
+=========================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#111;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero-header{
+
+    height:100vh;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,.60),
+    rgba(0,0,0,.40)),
+    url("images/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:30px 80px;
+}
+
+.logo{
+
+    color:white;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+.logo span{
+
+    color:#F36B21;
+}
+
+.menu{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+.menu a:hover{
+
+    color:#F36B21;
+}
+
+/* ===========================
+   CONTENU HERO
+=========================== */
+
+.hero{
+
+    height:calc(100vh - 100px);
+
+    display:flex;
+
+    align-items:center;
+
+    padding-left:80px;
+}
+
+.hero-content{
+
+    max-width:600px;
+
+    color:white;
+}
+
+.subtitle{
+
+    color:#F36B21;
+
+    font-weight:600;
+
+    letter-spacing:3px;
+
+    margin-bottom:15px;
+}
+
+.hero h1{
+
+    font-size:65px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+}
+
+.description{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#dddddd;
+
+    margin-bottom:40px;
+}
+
+/* ===========================
+   BOUTON
+=========================== */
+
+.btn{
+
+    display:inline-block;
+
+    padding:16px 40px;
+
+    background:#F36B21;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:5px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn:hover{
+
+    background:white;
+
+    color:#F36B21;
+}
